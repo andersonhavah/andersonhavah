@@ -40,6 +40,13 @@ Currently pursuing my Bachelor of Science in Software Development with BYU-IDAHO
 - System Management, configuration, and troubleshooting
 - Software installation, management, configuration, and troubleshooting
 
+###🎓 Education
+- Bachelor's Degree in software development at BYU-IDAHO (Anticipated August 2026)
+- Associate Degree in software development at BYU-IDAHO
+- Certificate in Web Development at BYU-IDAHO
+- Certificate in Web and Computer Programming at BYU-IDAHO
+- Certificate in Technical Support Engineer at ENSIGN COLLEGE
+
 ### 🚀 Featured Projects & Experience
 
 - **Handcrafted Haven:** A collaborative full-stack marketplace connecting artisans with buyers, leveraging Next.js and backend technologies to create a seamless user experience.
