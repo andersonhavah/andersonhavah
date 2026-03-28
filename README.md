@@ -18,22 +18,27 @@ Currently pursuing my Bachelor of Science in Software Development with BYU-IDAHO
 - JavaScript / TypeScript
 - Java
 - HTML5 & CSS3
+- Python
+- Kotlin
 
 **Frameworks & Libraries:**
 - Node.js & Express.js
 - Next.js
 - React.js
+- Spring
 
 **Databases & Tools:**
 - MongoDB
 - Git & GitHub
 - Docker
+- SQL, PostgreSQL
 - RESTful API Development & Documentation
 
 **IT & Systems Operations:**
 - Hardware Troubleshooting & PC Repair
 - Network Configuration & Routing
-- System Management
+- System Management, configuration, and troubleshooting
+- Software installation, management, configuration, and troubleshooting
 
 ### 🚀 Featured Projects & Experience
 
@@ -51,4 +56,4 @@ I am actively expanding my professional network and identifying exciting new car
 - **Facebook:** [anderson.havah](https://www.facebook.com/anderson.havah)
 
 ---
-⭐️ *Thanks for stopping by! Feel free to explore my pinned repositories below.*
+⭐️ *Thanks for stopping by! Feel free to explore my repositories.*
