@@ -10,7 +10,7 @@ Currently pursuing my Bachelor of Science in Software Development with BYU-IDAHO
 - 🌍 I am fully bilingual in **French** and **English**, utilizing both languages for professional communication and technical documentation.
 - 🔭 I’m currently collaborating on **Handcrafted Haven**, a full-stack web marketplace designed to help artisans showcase and sell their handcrafted products.
 - 🌱 I’m currently deepening my knowledge in **Java** (developing object-oriented console applications) and advanced **Node.js/MongoDB** architectures.
-- ⚡ Fun fact: Beyond writing code, I am an English as a Second Language (ESL) tutor and have a deep passion for hands-on PC repair and network routing.
+- ⚡ Fun fact: Beyond writing code, I am an English as a Second Language (ESL) tutor and have a deep passion for hands-on PC repair and network routing, hardware and software troubleshooting.
 
 ### 💻 Skills & Technologies
 
@@ -22,7 +22,7 @@ Currently pursuing my Bachelor of Science in Software Development with BYU-IDAHO
 **Frameworks & Libraries:**
 - Node.js & Express.js
 - Next.js
-- React.js *(A great addition to explore alongside Next.js!)*
+- React.js
 
 **Databases & Tools:**
 - MongoDB
