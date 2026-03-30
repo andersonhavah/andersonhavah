@@ -40,7 +40,7 @@ Currently pursuing my Bachelor of Science in Software Development with BYU-IDAHO
 - System Management, configuration, and troubleshooting
 - Software installation, management, configuration, and troubleshooting
 
-###🎓 Education
+### 🎓 Education
 - Bachelor's Degree in software development at BYU-IDAHO (Anticipated August 2026)
 - Associate Degree in software development at BYU-IDAHO
 - Certificate in Web Development at BYU-IDAHO
