@@ -52,7 +52,7 @@ Currently pursuing my Bachelor of Science in Software Development with BYU-IDAHO
 - **Handcrafted Haven:** A collaborative full-stack marketplace connecting artisans with buyers, leveraging Next.js and backend technologies to create a seamless user experience.
 - **Secure CRUD API System:** A backend development project incorporating complete CRUD operations with Node.js and MongoDB, featuring robust API documentation and strict security measures.
 - **Java Number Guessing Game:** A console-based application demonstrating core Object-Oriented Programming principles, including inheritance and interfaces.
-- **Front-End & UI Exploration:** Various responsive web design repositories (such as `Responsive-Website-Using-HTML-CSS-And-JavaScript` and `css-docs`) focusing on CSS Grid, Flexbox, and the box model.
+- **Library Management API:** A comprehensive RESTful API for managing a digital library system, built with Node.js, Express, and MongoDB. This application provides full CRUD operations for books and authors, alongside robust user authentication and authorization features.
 
 ### 📫 Let's Connect!
 
@@ -61,6 +61,7 @@ I am actively expanding my professional network and identifying exciting new car
 - **LinkedIn:** [in/anderson-havah](https://www.linkedin.com/in/anderson-havah/)
 - **X (Twitter):** [@havahanderson](https://x.com/havahanderson)
 - **Facebook:** [anderson.havah](https://www.facebook.com/anderson.havah)
+- **Instagram:** [anderson_havah](https://www.facebook.com/anderson.havah)
 
 ---
 ⭐️ *Thanks for stopping by! Feel free to explore my repositories.*
